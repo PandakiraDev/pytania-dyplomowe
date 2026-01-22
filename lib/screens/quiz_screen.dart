@@ -123,11 +123,13 @@ class _QuizScreenState extends State<QuizScreen> {
             ),
         ],
       ),
-      body: _quizFinished
-          ? _buildResultScreen()
-          : _quizStarted
-              ? _buildQuizScreen()
-              : _buildSetupScreen(),
+      body: SafeArea(
+        child: _quizFinished
+            ? _buildResultScreen()
+            : _quizStarted
+                ? _buildQuizScreen()
+                : _buildSetupScreen(),
+      ),
     );
   }
 

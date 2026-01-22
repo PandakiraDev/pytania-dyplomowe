@@ -164,7 +164,8 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
           ),
         ],
       ),
-      body: Column(
+      body: SafeArea(
+        child: Column(
         children: [
           // Progress Bar
           Padding(
@@ -314,6 +315,7 @@ class _FlashcardsScreenState extends State<FlashcardsScreen> {
             ),
           ),
         ],
+      ),
       ),
     );
   }

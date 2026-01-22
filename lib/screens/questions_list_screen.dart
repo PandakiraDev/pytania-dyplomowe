@@ -99,9 +99,10 @@ class _QuestionsListScreenState extends State<QuestionsListScreen> {
             ),
         ],
       ),
-      body: Column(
-        children: [
-          // Search Bar
+      body: SafeArea(
+        child: Column(
+          children: [
+            // Search Bar
           Padding(
             padding: const EdgeInsets.all(16),
             child: TextField(
@@ -310,7 +311,8 @@ class _QuestionsListScreenState extends State<QuestionsListScreen> {
                     },
                   ),
           ),
-        ],
+          ],
+        ),
       ),
     );
   }
